@@ -10,3 +10,5 @@
 Day N opens at local midnight on N December in each visitor's time zone. Answers are stored only in the visitor's own browser (localStorage); nothing is sent anywhere.
 
 Contact: aishin.light@gmail.com
+
+© 2026 Aishin. All rights reserved.
